@@ -192,8 +192,8 @@ importers:
         specifier: 26.6.2
         version: 26.6.2
       create-typescript-app:
-        specifier: 2.90.1
-        version: 2.90.1(bingo-systems@0.10.2)(typescript@5.9.3)
+        specifier: 2.91.0
+        version: 2.91.0(bingo-systems@0.10.2)(typescript@5.9.3)
       eslint:
         specifier: 10.17.0
         version: 10.17.0(jiti@2.7.0)
@@ -857,9 +857,6 @@ packages:
   '@types/normalize-package-data@2.4.4':
     resolution: {integrity: sha512-37i+OaWTh9qeK4LSHPsyRC7NahnGotNuZvjLSgcPzblpHB3rrCJxAOgI5gCdKm7coonsaX1Of0ILiTcnZjbfxA==}
 
-  '@types/parse-path@7.0.3':
-    resolution: {integrity: sha512-LriObC2+KYZD3FzCrgWGv/qufdUy4eXrxcLgQMfYXgPbLIecKIsVBaQgUPmxSSLcjmYbDTQbMgr6qr6l/eb7Bg==}
-
   '@typescript-eslint/eslint-plugin@8.76.0':
     resolution: {integrity: sha512-zZlTnZBaPtAuFcbFsFjUU5DcAj47rn4YH6I1gmIt9KqWYwsSjVDM6Sw/HlahpynfX/a2tTu3ybRCqUeuLMWS2g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -1137,8 +1134,8 @@ packages:
     resolution: {integrity: sha512-GW4qUsfFo59d0HbUibDlWv5wPz+vAAcaTWbKIuKCf0JkC7wWkSyf8f13IpXn5JkeMlB2P8iTSSIjwXljorg2vA==}
     engines: {node: '>=22'}
 
-  create-typescript-app@2.90.1:
-    resolution: {integrity: sha512-E8AM/S9GrHA9gm98ltevivle4Sf5UPZxjwPI63hUpGLGszNt+J8K/KIroBbQxWTbg7SHgyCqENjugk221nzfNA==}
+  create-typescript-app@2.91.0:
+    resolution: {integrity: sha512-+bGxEOYfaR4/nAgJRb8OIJI1ayXJOS8R6r7CoNOHORwYW/4Bw4WVT+haA5O0c0tYu4/BIeBkEYRQ+l98+qK8ZA==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -1417,14 +1414,8 @@ packages:
   git-hooks-list@4.3.1:
     resolution: {integrity: sha512-9+CgrTEyS+PgFKgK11sdyvrL8af34WhAsA9xLQcrFoQAUlzMuNuIUjHlADxC9vxFgzmDeCRfUuUEYOaF/zKVeQ==}
 
-  git-up@8.1.2:
-    resolution: {integrity: sha512-yx6ljzC+A6T+thY2Q7JEMCj+gAn3e8do1qlF4dbufLdUzCsjb/18rVLQ4dxD2Mjus+nnOX3/TAMOqfafo8rwYg==}
-
   git-up@9.0.0:
     resolution: {integrity: sha512-fWZCHJLfTUT27z8R3Sz4eBiD91oIqHjUIRdH4I+Rl7SyN6Wt3r2Q2SvUQVsueLwjJFBe47J5u0ndnYqYtl/VxQ==}
-
-  git-url-parse@16.1.1:
-    resolution: {integrity: sha512-LsklVS3TuMUSNSIpD71rU2tSNo7fOf9SDp6QJzUoN8R3KZZH/nVFn7q5kZIY7g0URpFIy4WcxluCc2Y0x2k38A==}
 
   git-url-parse@17.0.0:
     resolution: {integrity: sha512-S14YxdqBBTngZy0tQUMYqncr+l+OE3Y48KTvXHaxjB4Pha2FtH4Z5Aux/QeoWTqm4zj9JX6Qn46R4eZiLB+McA==}
@@ -1830,10 +1821,6 @@ packages:
 
   parse-url@11.2.1:
     resolution: {integrity: sha512-q0EmJAKknPTDYvkJ9rW2cD/Y03YdKp6xrQnZlwPQp84h0q7DRT2JTT7lP3mGSzt3v4sUpag6/4yyEMImk5uxuw==}
-    engines: {node: '>=14.13.0'}
-
-  parse-url@9.2.0:
-    resolution: {integrity: sha512-bCgsFI+GeGWPAvAiUv63ZorMeif3/U0zaXABGJbOWt5OH2KCaPHF6S+0ok4aqM9RuIPGyZdx9tR9l13PsW4AYQ==}
     engines: {node: '>=14.13.0'}
 
   parse5-htmlparser2-tree-adapter@7.1.0:
@@ -2923,8 +2910,6 @@ snapshots:
 
   '@types/normalize-package-data@2.4.4': {}
 
-  '@types/parse-path@7.0.3': {}
-
   '@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@5.9.3))(eslint@10.17.0(jiti@2.7.0))(typescript@5.9.3)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
@@ -3206,7 +3191,7 @@ snapshots:
 
   content-type@3.1.1: {}
 
-  create-typescript-app@2.90.1(bingo-systems@0.10.2)(typescript@5.9.3):
+  create-typescript-app@2.91.0(bingo-systems@0.10.2)(typescript@5.9.3):
     dependencies:
       '@prettier/sync': 0.6.1(prettier@3.10.1)
       '@typescript-eslint/typescript-estree': 8.76.0(typescript@5.9.3)
@@ -3217,7 +3202,7 @@ snapshots:
       cached-factory: 0.3.0
       cspell-populate-words: 0.3.1
       execa: 10.2.1
-      git-url-parse: 16.1.1
+      git-url-parse: 17.0.0
       github-default-labels: 0.1.2
       html-to-text: 10.0.1
       image-size: 2.4.0
@@ -3586,19 +3571,10 @@ snapshots:
 
   git-hooks-list@4.3.1: {}
 
-  git-up@8.1.2:
-    dependencies:
-      is-ssh: 1.4.2
-      parse-url: 9.2.0
-
   git-up@9.0.0:
     dependencies:
       is-ssh: 1.4.2
       parse-url: 11.2.1
-
-  git-url-parse@16.1.1:
-    dependencies:
-      git-up: 8.1.2
 
   git-url-parse@17.0.0:
     dependencies:
@@ -3949,11 +3925,6 @@ snapshots:
 
   parse-url@11.2.1:
     dependencies:
-      parse-path: 7.1.2
-
-  parse-url@9.2.0:
-    dependencies:
-      '@types/parse-path': 7.0.3
       parse-path: 7.1.2
 
   parse5-htmlparser2-tree-adapter@7.1.0:
