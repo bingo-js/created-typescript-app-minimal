@@ -541,8 +541,8 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@isaacs/nonrecursive-glob-match@1.1.9':
-    resolution: {integrity: sha512-uXuV6TxU6czn7KUFnzIMwFCv4WJjOQWFViuBHIagewb5IVG4wvziEE6PIecZ68onEFrvfIRFoI1CqsQrKnC3tA==}
+  '@isaacs/nonrecursive-glob-match@1.1.10':
+    resolution: {integrity: sha512-pQMvZGBgtTvvolXXMI9LP5wlvBWgSXYV9tsjn46E7oh6+LSm+xKCLwBEGblk6XUlyjcbKd1m4khoIwaiMCXs+w==}
 
   '@keyv/bigmap@1.3.1':
     resolution: {integrity: sha512-WbzE9sdmQtKy8vrNPa9BRnwZh5UF4s1KTmSK0KUVLo3eff5BlQNNWDnFOouNpKfPKDnms9xynJjsMYjMaT/aFQ==}
@@ -679,6 +679,9 @@ packages:
 
   '@octokit/types@18.0.0':
     resolution: {integrity: sha512-l6bAF43PNxkJp6g+W4PjoUSSkxHomXw2nOum5CTftJz1NlV3vu93NImgOYtLf6CbBUb5j+fiuzW0PPQ5JTSvZA==}
+
+  '@octokit/types@19.0.0':
+    resolution: {integrity: sha512-+9fOnQk2MJT1nfEbahh9jyFpfdixnRaVA4c0nN/B+SEFjlhOU/c15efaO52aPEW2PyF98GNTjEhHxBYEme4hmA==}
 
   '@octokit/webhooks-methods@6.0.0':
     resolution: {integrity: sha512-MFlzzoDJVw/GcbfzVC1RLR36QqkTLUf79vLVO3D+xn7r0QgxnFoLZgtrzxiQErAjFUOdH6fas2KeQJ1yr/qaXQ==}
@@ -849,8 +852,8 @@ packages:
   '@tybys/wasm-util@0.10.5':
     resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
 
-  '@types/aws-lambda@8.10.165':
-    resolution: {integrity: sha512-zV/gCSRMFsLEmU/IjbDSP62ASJYKQx2CGR1nuwUFJapA3kDYdB1xQ9JUkUDo+N0Mx9j69qTJK6i41ZpGvILvQQ==}
+  '@types/aws-lambda@8.10.166':
+    resolution: {integrity: sha512-D0K6JnYd9O8ufmvN+bVyiPuTXjwA1ip57btiuKtLgccYKbmyV1vWJdS/h2vd2IEYddCaTXpb3sxOTya1PLYjgA==}
 
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
@@ -1046,15 +1049,15 @@ packages:
     resolution: {integrity: sha512-4l32oqua0XqtaodGulvfHTOi/9MxxZQQGYA5tMsnjpAg4PXMQX868g+PpUQAaG/q74P1+YRGXz0r7TB6mtjmNw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  bingo-requests@0.8.0:
-    resolution: {integrity: sha512-p0Y6WPRUdSrNAYPhdF+hr7FgaP4EbIhllA36uh1azHylzMVsPg9Ae+5FubjfSKbIL8ngJs1BL9irC3cMGigBzQ==}
+  bingo-requests@0.8.1:
+    resolution: {integrity: sha512-L2amuvXNPoMvNv2C32PMit/HzRlwxcBtDqs2wrwo1OnGNkn/P0n45jirwOYhxF8FEOlxRVCFBtt0+QT8Y2jOLw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  bingo-stratum@0.12.3:
-    resolution: {integrity: sha512-TN0kK2eAIEV/8Jy4Spr87oNheYwsY16uaE7RNueAdRHOLcfhAD086K6ipwlPAY1DOi2tH8duvb3W111vl5wu8A==}
+  bingo-stratum@0.12.4:
+    resolution: {integrity: sha512-HC8SjgV6PwAigXrC4H6X/lr2EB682kyTOQts20gZFYAuDqzuqbLID5eBzyQTb41lV+tIfyqoH4394507beDBSQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     peerDependencies:
-      bingo: ^0.18.0
+      bingo: ^0.18.2
       bingo-fs: ^0.9.0
       bingo-systems: ^0.10.2
       zod: ^4.4.3
@@ -1063,8 +1066,8 @@ packages:
     resolution: {integrity: sha512-D7h4TDhpp2hHeyE5bfpec1YezXbIV5+ZxCvfwxoSdv9pQsWLTAWB2cwVvoeht2JxGpik1uTG2mociHxevN9Cfw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  bingo@0.18.0:
-    resolution: {integrity: sha512-/gBz+ksYS09dWr6a9+fFHYut3gtPscMfB6NBBtjv8MuG684oCo4H/dVAAUlPyih7Kam7fdj3VPHgu8WVT3y/5w==}
+  bingo@0.18.2:
+    resolution: {integrity: sha512-pg97v2G8sG+ZO1QcpNMa14VOVW8rpi+ftQIAf0n45/hGYUflwLvAc8NhEx2B2Dao3/1DuzrMEDsgdJkPnWTmXQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
@@ -1461,8 +1464,8 @@ packages:
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
 
-  hookified@3.3.0:
-    resolution: {integrity: sha512-7itCHBx6OrPuJRWo+0DpqQUg5D065a+njwbfZnjg6+Hkhvrsgbo5B9ZLRVn6EaAIzy94pqPp9YuOPPtfQsBg0Q==}
+  hookified@3.3.1:
+    resolution: {integrity: sha512-ORUEDMQ9CkwDKKg4hAwMiCQ4famgD9kSsVzpfsDlyviBRWJ1As3M9yaJvpIH702Ru7MJGFnOLeabeHKxwqE/5A==}
     engines: {node: '>=22.18.0'}
 
   hosted-git-info@10.1.1:
@@ -1665,15 +1668,15 @@ packages:
     resolution: {integrity: sha512-iPZK6eYjbxRu3uB4/WZ3EsEIMJFMqAoopl3R+zuq0UjcAm/MO6KCweDgPfP3elTztoKP3KtnVHxTn2NHBSDVUw==}
     engines: {node: '>=10'}
 
-  lru-cache@11.6.3:
-    resolution: {integrity: sha512-bRx0MIfLd1NVOLmgnbTRw81pAj6UkXquFg2M3n6e2f8Bsw2C3Woh0gNMIgYdeZ8pbiPCEGAMBC1iy1FOjVLosg==}
+  lru-cache@11.6.6:
+    resolution: {integrity: sha512-Heyr7jU6mBSH7OHibrSrq9YqnGbWmIoYpJgGwhht+5bKBRHK1yPNf/OFk+1MnWTewID1IoALBqctcte5zvu/Kw==}
     engines: {node: 20 || >=22}
 
   make-synchronized@0.8.0:
     resolution: {integrity: sha512-DZu4lwc0ffoFz581BSQa/BJl+1ZqIkoRQ+VejMlH0VrP4E86StAODnZujZ4sepumQj8rcP7wUnUBGM8Gu+zKUA==}
 
-  marked@18.4.2:
-    resolution: {integrity: sha512-EHujIgGWudiac7qfNcbxZNaxyQej0dGsZhcxGzbnO4HeqaAntrvOnVE5RGrDRMMLjnmooblSINei/xD05Ma0wQ==}
+  marked@18.4.4:
+    resolution: {integrity: sha512-ckL5Z3LCJOwBqkBvc8CyXeLTQEuudO3UPs7aqAt//ffRQX8vsX/T5aIHmyl4ppMXUwQbZCRzGCQVtlYRgPbGkA==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -1696,8 +1699,8 @@ packages:
     resolution: {integrity: sha512-OqbOk5oEQeAZ8WXWydlu9HJjz9WVdEIvamMCcXmuqUYjTknH/sqsWvhQ3vgwKFRR1HpjvNBKQ37nbJgYzGqGcg==}
     engines: {node: '>=6'}
 
-  minimatch@11.0.19:
-    resolution: {integrity: sha512-k74Kq8GIMPEh/ygepGxIYNv/AMT1lf98ckFRB9HnSAkGdEjyXih2Y+kb/jGLU8myZtadZa2ldDunKROH4rEn6Q==}
+  minimatch@11.0.22:
+    resolution: {integrity: sha512-1/hfIjxy9W/DwrhEJSixQiEok82IMlLFK8Wsov3AkQrDz4nYD2jkRhSApxw0enJAodDGUf6Z14aS0IFj5f9SxA==}
     engines: {node: 20 || >=22}
 
   mount-point@3.0.0:
@@ -2034,8 +2037,8 @@ packages:
   sort-object-keys@2.1.0:
     resolution: {integrity: sha512-SOiEnthkJKPv2L6ec6HMwhUcN0/lppkeYuN1x63PbyPRrgSPIuBJCiYxYyvWRTtjMlOi14vQUCGUJqS6PLVm8g==}
 
-  sort-package-json@4.2.0:
-    resolution: {integrity: sha512-1SJwCfsDY9KlwH05i7jdu7VYgQbJ/buX/XNFLGA4CaiSzVVojkRd8Kn2LC9XZDQrxgWsuqUpGvWDrArPeO88SQ==}
+  sort-package-json@4.2.1:
+    resolution: {integrity: sha512-il0DH6g0xvAu2QRIWoYk4DZr1ymc7+KppGyMnozJjP2QaWrezUsT18+FlZCObytoSMzenBP9I19lQzOmITv1Hw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -2307,7 +2310,7 @@ snapshots:
     dependencies:
       '@cacheable/utils': 2.5.2
       '@keyv/bigmap': 1.3.1(keyv@5.6.0)
-      hookified: 3.3.0
+      hookified: 3.3.1
       keyv: 5.6.0
 
   '@cacheable/utils@2.5.2':
@@ -2577,7 +2580,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3
-      minimatch: 11.0.19
+      minimatch: 11.0.22
     transitivePeerDependencies:
       - supports-color
 
@@ -2616,7 +2619,7 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@isaacs/nonrecursive-glob-match@1.1.9': {}
+  '@isaacs/nonrecursive-glob-match@1.1.10': {}
 
   '@keyv/bigmap@1.3.1(keyv@5.6.0)':
     dependencies:
@@ -2725,7 +2728,7 @@ snapshots:
       '@octokit/core': 7.0.8
       '@octokit/oauth-authorization-url': 8.0.0
       '@octokit/oauth-methods': 6.0.5
-      '@types/aws-lambda': 8.10.165
+      '@types/aws-lambda': 8.10.166
       universal-user-agent: 7.0.3
 
   '@octokit/oauth-authorization-url@8.0.0': {}
@@ -2792,6 +2795,10 @@ snapshots:
   '@octokit/types@18.0.0':
     dependencies:
       '@octokit/openapi-types': 29.0.1
+
+  '@octokit/types@19.0.0':
+    dependencies:
+      '@octokit/openapi-types': 30.0.0
 
   '@octokit/webhooks-methods@6.0.0': {}
 
@@ -2899,7 +2906,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@types/aws-lambda@8.10.165': {}
+  '@types/aws-lambda@8.10.166': {}
 
   '@types/estree@1.0.11': {}
 
@@ -2984,7 +2991,7 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       '@typescript-eslint/visitor-keys': 8.77.0
       debug: 4.4.3
-      minimatch: 11.0.19
+      minimatch: 11.0.22
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
@@ -3081,13 +3088,13 @@ snapshots:
 
   bingo-fs@0.9.0: {}
 
-  bingo-requests@0.8.0:
+  bingo-requests@0.8.1:
     dependencies:
-      '@octokit/types': 18.0.0
+      '@octokit/types': 19.0.0
 
-  bingo-stratum@0.12.3(bingo-fs@0.9.0)(bingo-systems@0.10.2)(bingo@0.18.0)(zod@4.6.7):
+  bingo-stratum@0.12.4(bingo-fs@0.9.0)(bingo-systems@0.10.2)(bingo@0.18.2)(zod@4.6.7):
     dependencies:
-      bingo: 0.18.0
+      bingo: 0.18.2
       bingo-fs: 0.9.0
       bingo-systems: 0.10.2
       cached-factory: 0.3.0
@@ -3103,12 +3110,12 @@ snapshots:
       get-github-auth-token: 0.2.2
       octokit: 5.0.7
 
-  bingo@0.18.0:
+  bingo@0.18.2:
     dependencies:
       '@clack/prompts': 1.9.0
       all-properties-lazy: 0.1.1
       bingo-fs: 0.9.0
-      bingo-requests: 0.8.0
+      bingo-requests: 0.8.1
       bingo-systems: 0.10.2
       cached-factory: 0.3.0
       call-id: 0.1.0
@@ -3141,7 +3148,7 @@ snapshots:
     dependencies:
       '@cacheable/memory': 2.2.2
       '@cacheable/utils': 2.5.2
-      hookified: 3.3.0
+      hookified: 3.3.1
       keyv: 5.6.0
       qified: 0.13.4
 
@@ -3192,9 +3199,9 @@ snapshots:
       '@prettier/sync': 0.6.1(prettier@3.10.1)
       '@typescript-eslint/typescript-estree': 8.77.0(typescript@5.9.3)
       all-contributors-types: 0.1.0
-      bingo: 0.18.0
+      bingo: 0.18.2
       bingo-fs: 0.9.0
-      bingo-stratum: 0.12.3(bingo-fs@0.9.0)(bingo-systems@0.10.2)(bingo@0.18.0)(zod@4.6.7)
+      bingo-stratum: 0.12.4(bingo-fs@0.9.0)(bingo-systems@0.10.2)(bingo@0.18.2)(zod@4.6.7)
       cached-factory: 0.3.0
       cspell-populate-words: 0.4.0
       execa: 10.2.1
@@ -3202,14 +3209,14 @@ snapshots:
       github-default-labels: 0.2.0
       html-to-text: 10.0.1
       image-size: 2.4.0
-      input-from-file: 0.10.0(bingo@0.18.0)
-      input-from-file-json: 0.9.0(bingo@0.18.0)
-      input-from-script: 0.10.0(bingo@0.18.0)
+      input-from-file: 0.10.0(bingo@0.18.2)
+      input-from-file-json: 0.9.0(bingo@0.18.2)
+      input-from-script: 0.10.0(bingo@0.18.2)
       js-yaml: 5.6.1
       json5: 2.2.3
       lazy-value: 3.0.0
-      marked: 18.4.2
-      minimatch: 11.0.19
+      marked: 18.4.4
+      minimatch: 11.0.22
       npm-user: 6.1.1
       object-strings-deep: 0.1.3
       parse-author: 2.0.0
@@ -3220,7 +3227,7 @@ snapshots:
       semver: 7.8.6
       set-github-repository-labels: 0.3.0
       sort-keys: 6.0.1
-      sort-package-json: 4.2.0
+      sort-package-json: 4.2.1
       title-case: 4.3.2
       trash-cli: 7.2.0
       zod: 4.6.7
@@ -3438,7 +3445,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.19
+      minimatch: 11.0.22
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -3546,7 +3553,7 @@ snapshots:
     dependencies:
       cacheable: 2.6.0
       flatted: 3.6.1
-      hookified: 3.3.0
+      hookified: 3.3.1
 
   flatted@3.6.1: {}
 
@@ -3614,21 +3621,21 @@ snapshots:
 
   hashery@3.0.6:
     dependencies:
-      hookified: 3.3.0
+      hookified: 3.3.1
 
   hookable@6.1.2: {}
 
   hookified@1.15.1: {}
 
-  hookified@3.3.0: {}
+  hookified@3.3.1: {}
 
   hosted-git-info@10.1.1:
     dependencies:
-      lru-cache: 11.6.3
+      lru-cache: 11.6.6
 
   hosted-git-info@9.0.3:
     dependencies:
-      lru-cache: 11.6.3
+      lru-cache: 11.6.6
 
   html-to-text@10.0.1:
     dependencies:
@@ -3674,20 +3681,20 @@ snapshots:
 
   ini@6.0.0: {}
 
-  input-from-file-json@0.9.0(bingo@0.18.0):
+  input-from-file-json@0.9.0(bingo@0.18.2):
     dependencies:
-      bingo: 0.18.0
-      input-from-file: 0.10.0(bingo@0.18.0)
+      bingo: 0.18.2
+      input-from-file: 0.10.0(bingo@0.18.2)
       zod: 4.6.7
 
-  input-from-file@0.10.0(bingo@0.18.0):
+  input-from-file@0.10.0(bingo@0.18.2):
     dependencies:
-      bingo: 0.18.0
+      bingo: 0.18.2
       zod: 4.6.7
 
-  input-from-script@0.10.0(bingo@0.18.0):
+  input-from-script@0.10.0(bingo@0.18.2):
     dependencies:
-      bingo: 0.18.0
+      bingo: 0.18.2
       zod: 4.6.7
 
   is-docker@3.0.0: {}
@@ -3763,11 +3770,11 @@ snapshots:
     dependencies:
       p-locate: 5.0.0
 
-  lru-cache@11.6.3: {}
+  lru-cache@11.6.6: {}
 
   make-synchronized@0.8.0: {}
 
-  marked@18.4.2: {}
+  marked@18.4.4: {}
 
   meow@14.1.0: {}
 
@@ -3782,9 +3789,9 @@ snapshots:
 
   mimic-fn@2.1.0: {}
 
-  minimatch@11.0.19:
+  minimatch@11.0.22:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.9
+      '@isaacs/nonrecursive-glob-match': 1.1.10
       brace-expansion: 5.1.6
 
   mount-point@3.0.0:
@@ -3990,7 +3997,7 @@ snapshots:
 
   qified@0.13.4:
     dependencies:
-      hookified: 3.3.0
+      hookified: 3.3.1
 
   quansync@1.0.0: {}
 
@@ -4101,7 +4108,7 @@ snapshots:
 
   sort-object-keys@2.1.0: {}
 
-  sort-package-json@4.2.0:
+  sort-package-json@4.2.1:
     dependencies:
       detect-indent: 7.0.2
       detect-newline: 4.0.1
